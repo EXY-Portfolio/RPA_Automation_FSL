@@ -1,0 +1,233 @@
+{
+	"horairesApp": [{
+		"app": "NIMS",
+		"ouverture": [{
+			"orga": "000",
+			"horaires": [{
+				"joursSemaine": ["L", "M", "Me", "J", "V"],
+				"hd": "05:45:00",
+				"hf": "19:00:00"
+			},{
+				"joursSemaine": ["S"],
+				"hd": "05:45:00",
+				"hf": "19:00:00"
+			}]
+		}, {
+			"orga": "971",
+			"horaires": [{
+				"joursSemaine": ["L", "M", "Me", "J", "V"],
+				"hd": "10:45:00",
+				"hf": "23:30:00"
+			}]
+		}, {
+			"orga": "972",
+			"horaires": [{
+				"joursSemaine": ["L", "M", "Me", "J", "V"],
+				"hd": "10:45:00",
+				"hf": "23:30:00"
+			}]
+		}, {
+			"orga": "973",
+			"horaires": [{
+				"joursSemaine": ["L", "M", "Me", "J", "V"],
+				"hd": "09:45:00",
+				"hf": "23:30:00"
+			}]
+		}, {
+			"orga": "974",
+			"horaires": [{
+				"joursSemaine": ["L", "M", "Me", "J", "V"],
+				"hd": "02:45:00",
+				"hf": "15:30:00"
+			}]
+		}, {
+			"orga": "976",
+			"horaires": [{
+				"joursSemaine": ["L", "M", "Me", "J", "V"],
+				"hd": "02:45:00",
+				"hf": "15:30:00"
+			}]
+		}]
+	}, {
+		"app": "FICOBA",
+		"ouverture": [{
+			"orga": "000",
+			"horaires": [{
+				"joursSemaine": ["L", "M", "Me", "J", "V", "S", "D"],
+				"hd": "00:00:00",
+				"hf": "23:59:59"
+			}]
+		}]
+	},{
+		"app": "PORTAILTI",
+		"ouverture": [{
+			"orga": "000",
+			"horaires": [{
+				"joursSemaine": ["L", "M", "Me", "J", "V", "S"],
+				"hd": "04:00:00",
+				"hf": "23:59:59"
+			}]
+		}]
+	}, {
+		"app": "EOPPS",
+		"ouverture": [{
+			"orga": "000",
+			"horaires": [{
+				"joursSemaine": ["L", "M", "Me", "J", "V", "S", "D"],
+				"hd": "00:10:00",
+				"hf": "23:55:00"
+			}]
+		}]
+	}, {
+		"app": "GRH",
+		"ouverture": [{
+			"orga": "000",
+			"horaires": [{
+				"joursSemaine": ["L", "M", "Me", "J", "V", "S"],
+				"hd": "06:00:00",
+				"hf": "18:59:59"
+			}]
+		}]
+	},{
+		"app": "MAGIC",
+		"ouverture": [{
+			"orga": "000",
+			"horaires": [{
+				"joursSemaine": ["L", "M", "Me", "J", "V"],
+				"hd": "01:00:00",
+				"hf": "18:59:59"
+			}]
+		}, {
+			"orga": "971",
+			"horaires": [{
+				"joursSemaine": ["L", "M", "Me", "J", "V"],
+				"hd": "10:45:00",
+				"hf": "23:30:00"
+			}]
+		}, {
+			"orga": "972",
+			"horaires": [{
+				"joursSemaine": ["L", "M", "Me", "J", "V"],
+				"hd": "10:45:00",
+				"hf": "23:30:00"
+			}]
+		}, {
+			"orga": "973",
+			"horaires": [{
+				"joursSemaine": ["L", "M", "Me", "J", "V"],
+				"hd": "09:45:00",
+				"hf": "23:30:00"
+			}]
+		}, {
+			"orga": "974",
+			"horaires": [{
+				"joursSemaine": ["L", "M", "Me", "J", "V"],
+				"hd": "02:45:00",
+				"hf": "15:30:00"
+			}]
+		}, {
+			"orga": "976",
+			"horaires": [{
+				"joursSemaine": ["L", "M", "Me", "J", "V"],
+				"hd": "02:45:00",
+				"hf": "15:30:00"
+			}]
+		}]
+	},{
+		"app": "CORALI",
+		"ouverture": [{
+			"orga": "000",
+			"horaires": [{
+				"joursSemaine": ["L", "M", "Me", "J", "V"],
+				"hd": "04:00:00",
+				"hf": "18:59:59"
+			}]
+		}, {
+			"orga": "971",
+			"horaires": [{
+				"joursSemaine": ["L", "M", "Me", "J", "V"],
+				"hd": "10:45:00",
+				"hf": "23:30:00"
+			}]
+		}, {
+			"orga": "972",
+			"horaires": [{
+				"joursSemaine": ["L", "M", "Me", "J", "V"],
+				"hd": "10:45:00",
+				"hf": "23:30:00"
+			}]
+		}, {
+			"orga": "973",
+			"horaires": [{
+				"joursSemaine": ["L", "M", "Me", "J", "V"],
+				"hd": "09:45:00",
+				"hf": "23:30:00"
+			}]
+		}, {
+			"orga": "974",
+			"horaires": [{
+				"joursSemaine": ["L", "M", "Me", "J", "V"],
+				"hd": "02:45:00",
+				"hf": "15:30:00"
+			}]
+		}, {
+			"orga": "976",
+			"horaires": [{
+				"joursSemaine": ["L", "M", "Me", "J", "V"],
+				"hd": "02:45:00",
+				"hf": "15:30:00"
+			}]
+		}]
+	},{
+		"app": "ARIPA",
+		"ouverture": [{
+			"orga": "000",
+			"horaires": [{
+				"joursSemaine": ["L", "M", "Me", "J", "V"],
+				"hd": "05:45:00",
+				"hf": "19:00:00"
+			},{
+				"joursSemaine": ["S"],
+				"hd": "05:45:00",
+				"hf": "19:00:00"
+			}]
+		}, {
+			"orga": "971",
+			"horaires": [{
+				"joursSemaine": ["L", "M", "Me", "J", "V"],
+				"hd": "10:45:00",
+				"hf": "23:30:00"
+			}]
+		}, {
+			"orga": "972",
+			"horaires": [{
+				"joursSemaine": ["L", "M", "Me", "J", "V"],
+				"hd": "10:45:00",
+				"hf": "23:30:00"
+			}]
+		}, {
+			"orga": "973",
+			"horaires": [{
+				"joursSemaine": ["L", "M", "Me", "J", "V"],
+				"hd": "09:45:00",
+				"hf": "23:30:00"
+			}]
+		}, {
+			"orga": "974",
+			"horaires": [{
+				"joursSemaine": ["L", "M", "Me", "J", "V"],
+				"hd": "02:45:00",
+				"hf": "15:30:00"
+			}]
+		}, {
+			"orga": "976",
+			"horaires": [{
+				"joursSemaine": ["L", "M", "Me", "J", "V"],
+				"hd": "02:45:00",
+				"hf": "15:30:00"
+			}]
+		}]
+	}],
+	"ferie": ["01-01","04-05", "05-01", "05-08", "07-14", "08-15", "11-01", "11-11", "12-25"]
+
+}

@@ -1,0 +1,18 @@
+{
+	// PARAMETRES LOCAUX
+
+	// Emplacement des fichiers de données injects en fil d'attente.
+	//Chaque ligne de chaque fichier, correspond à un élément à traiter par l'automate
+	//(utiliser des \ et les doubler)
+	//Exemple : "\\\\sidrestit.intra.cnaf\\restit\\orgaxxx\\public\\Robots_locaux\\SQUELETTE_QUEUE\\Input\\*.csv"
+	"inputDataFiles" : "*.csv",
+	
+	//Feuille du classeur si fichier excel utilisé dans inputDataFiles (facultatif)
+	//"inputDataFilesSheet" : "Feuil1",
+
+	// Destinataire du Bilan de traitement
+	"varDestinatairesBilan" : "prenom.nom@cafxxxx.cnafmail.fr",
+	
+	// Nb max de dossiers traités par l'automate à chaque execution
+	"NbDossiermax" : "50"
+}

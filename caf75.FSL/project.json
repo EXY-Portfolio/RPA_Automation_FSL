@@ -1,0 +1,80 @@
+{
+  "name": "caf75.FSL",
+  "projectId": "372c0f7a-c968-473c-a19a-72f2f3139b6f",
+  "description": "FSL - Version Squelette LIB 2023 avec chiffrement de files d'attente",
+  "main": "Main.xaml",
+  "dependencies": {
+    "cnaf.api.ged": "23.10.1-SNAPSHOT",
+    "cnaf.api.html2pdf": "23.10.1-SNAPSHOT",
+    "cnaf.api.nims": "23.10.3",
+    "cnaf.api.nims.dicoficheclient": "23.10.3",
+    "cnaf.api.nims.dicoficheclient-master": "23.10.1-SNAPSHOT",
+    "cnaf.api.pdf": "23.10.2",
+    "cnaf.api.queue": "1.0.7",
+    "cnaf.api.template": "2023.10.3-SNAPSHOT",
+    "cnaf.api.utils": "23.10.25",
+    "cnaf.LanceActivitesNims": "2.0.9",
+    "cnaf.processKiller": "1.0.6",
+    "DH.WindowsXT.Activities": "[1.4.14.3]",
+    "Microsoft.Activities.Extensions": "[2.0.6.9]",
+    "Modern-UI-Cnaf": "1.0.9",
+    "Newtonsoft.Json": "[13.0.3]",
+    "System.Runtime.CompilerServices.Unsafe": "[6.1.0]",
+    "UiPath.Cryptography.Activities": "[1.6.1]",
+    "UiPath.Excel.Activities": "[2.22.4]",
+    "UiPath.Mail.Activities": "[1.23.11]",
+    "UiPath.System.Activities": "[23.10.6]",
+    "UiPath.UIAutomation.Activities": "[23.10.13]",
+    "UiPath.WebAPI.Activities": "[1.18.0]"
+  },
+  "webServices": [],
+  "entitiesStores": [],
+  "schemaVersion": "4.0",
+  "studioVersion": "20.10.2.0",
+  "projectVersion": "2023.10.57",
+  "runtimeOptions": {
+    "autoDispose": false,
+    "netFrameworkLazyLoading": false,
+    "isPausable": true,
+    "isAttended": false,
+    "requiresUserInteraction": true,
+    "supportsPersistence": false,
+    "workflowSerialization": "DataContract",
+    "excludedLoggedData": [
+      "Private:*",
+      "*password*"
+    ],
+    "executionType": "Workflow",
+    "readyForPiP": false,
+    "startsInPiP": false,
+    "mustRestoreAllDependencies": false,
+    "pipType": "ChildSession"
+  },
+  "designOptions": {
+    "projectProfile": "Developement",
+    "outputType": "Process",
+    "libraryOptions": {
+      "includeOriginalXaml": false,
+      "privateWorkflows": []
+    },
+    "processOptions": {
+      "ignoredFiles": []
+    },
+    "fileInfoCollection": [],
+    "modernBehavior": true,
+    "saveToCloud": false
+  },
+  "expressionLanguage": "VisualBasic",
+  "entryPoints": [
+    {
+      "filePath": "Main.xaml",
+      "uniqueId": "3179dda4-a176-4c05-8e10-554eb7caa39f",
+      "input": [],
+      "output": []
+    }
+  ],
+  "isTemplate": false,
+  "templateProjectData": {},
+  "publishData": {},
+  "targetFramework": "Legacy"
+}

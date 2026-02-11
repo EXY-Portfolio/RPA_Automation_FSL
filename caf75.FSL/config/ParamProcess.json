@@ -1,0 +1,24 @@
+﻿{
+	// LISTE DES PARAMETRES NECESSAIRES AU FONCTIONNEMENT DE L'AUTOMATE	
+
+	// PARAMETRES GENERAUX
+	// Mode de Gestion des Queues (Local pour gestion queues déconnectées / "Orchestrator" si mode connecté)	
+	//"varQueueMode" : "Local",
+	"varQueueMode" : "Orchestrator",
+	// Type de Robot (attended / unattended)
+	"robotType" : "unattended",
+	
+	// JEUX DE PARAMETRES POUR UNE UTILISATION NIMS CORBEILLE (Facultatif, donné à titre d'exemple, à voir suivant Dev)
+	// Ligne de commande pour lancer l"intégration 
+	"varLigneCommandeIntweb" : "\\\\cafsinn.cnaf\\NETLOGON\\Int_W7_V1.cmd",
+	// Activité Nims à lancer
+	"varActiviteNims" : "Gérer les traitements spécifiques",
+	// Code Service corbeille de départ
+	"varCodeService" : "",
+	// Code Distribution corbeille de départ
+	"varCodeDistribution" : "",
+	// Code Service corbeille de réaffection pour les cas en Err
+	"ReaffCodeServiceErr" : "",
+	// Code Service corbeille de réaffection pour les cas en Err
+	"ReaffCodeDistributionErr" : ""
+}

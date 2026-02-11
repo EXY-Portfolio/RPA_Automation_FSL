@@ -1,0 +1,18 @@
+{
+	"ParamProcessFile" : "ParamProcess.json",
+	"ParamCafFile" : "ParamCaf.json ",
+	
+	"GRH" : "\\\\spro01puti-sosi.si.cnaf.info\\PRO_FICUTIL_XXX_P_RH\\grh\\",
+	"SMTPServeur" : "smtp1.si.cnaf.info",
+	"SMTPPort" : 25,
+	"api.utils.mail.fromdefault" : "pasdereponse@cafbordeaux.cnafmail.fr",
+	"api.utils.mail.subject.prefix" : "ASSISTANT DIGITAL" ,
+	
+	"HorairesOuvertureAppli2" : "horairesOuvertureApplis.json",
+	
+	"DepotImpBurged" : "\\\\srvimpburged-ADAM.si.cnaf.info\\Data_ImpBurGED",
+	"DepotImpBurged-dev" : "\\\\srvimpburged-ADAM.si.cnaf.info\\Data_ImpBurGED",
+	"urlServeurGed" : "http://vlpsofic01-esb.si.cnaf.info/",
+	"urlServeurGed-dev" : "http://vlpsofic01-esb.si.cnaf.info/",
+	
+}
